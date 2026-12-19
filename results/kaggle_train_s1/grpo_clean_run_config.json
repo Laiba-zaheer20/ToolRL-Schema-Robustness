@@ -1,0 +1,29 @@
+{
+  "algo": "grpo",
+  "condition": "clean",
+  "preset": "train",
+  "p": null,
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "out": "/kaggle/working/ckpt_s1/grpo_clean",
+  "epochs": 2,
+  "max_steps": 500,
+  "hours": 9.5,
+  "lr": 1e-05,
+  "lora_r": 32,
+  "batch": 2,
+  "grad_accum": 16,
+  "num_generations": 4,
+  "max_prompt": 2048,
+  "max_completion": 512,
+  "use_vllm": true,
+  "vllm_mem": 0.25,
+  "save_steps": 25,
+  "seed": 1,
+  "merge_only": false,
+  "data_stats": {
+    "perturbed": 0,
+    "dropped_long": 78,
+    "dropped_too_many_tokens": 0
+  },
+  "n_rows": 7684
+}

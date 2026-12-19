@@ -1,0 +1,343 @@
+{
+  "clean": {
+    "level1": {
+      "n": 399,
+      "applied": {},
+      "skipped": {}
+    },
+    "level2": {
+      "n": 67,
+      "applied": {},
+      "skipped": {}
+    },
+    "level3": {
+      "n": 131,
+      "applied": {},
+      "skipped": {}
+    }
+  },
+  "eval_seen": {
+    "level1": {
+      "n": 399,
+      "applied": {
+        "tool_rename": 383,
+        "param_rename": 382,
+        "shuffle_params": 399,
+        "shuffle_tools": 348,
+        "paraphrase": 399,
+        "_perturbed": 399,
+        "distractors": 204
+      },
+      "skipped": {}
+    },
+    "level2": {
+      "n": 67,
+      "applied": {
+        "distractors": 29,
+        "tool_rename": 59,
+        "param_rename": 56,
+        "shuffle_params": 61,
+        "shuffle_tools": 47,
+        "paraphrase": 61,
+        "_perturbed": 61
+      },
+      "skipped": {
+        "call to tool not in schema: 'DeleteReminder'": 1,
+        "call to tool not in schema: 'GetUserToken'": 1,
+        "call to tool not in schema: 'AddMeeting'": 2,
+        "call to tool not in schema: 'QueryMeeting'": 1,
+        "call to tool not in schema: 'DeleteMeeting'": 1
+      }
+    },
+    "level3": {
+      "n": 131,
+      "applied": {
+        "tool_rename": 127,
+        "param_rename": 117,
+        "shuffle_params": 131,
+        "paraphrase": 131,
+        "_perturbed": 131,
+        "distractors": 71,
+        "shuffle_tools": 111
+      },
+      "skipped": {}
+    }
+  },
+  "eval_heldout": {
+    "level1": {
+      "n": 399,
+      "applied": {
+        "tool_rename": 383,
+        "param_rename": 382,
+        "shuffle_params": 399,
+        "shuffle_tools": 348,
+        "paraphrase": 399,
+        "style_python": 399,
+        "_perturbed": 399,
+        "distractors": 204
+      },
+      "skipped": {}
+    },
+    "level2": {
+      "n": 67,
+      "applied": {
+        "distractors": 29,
+        "tool_rename": 59,
+        "param_rename": 56,
+        "shuffle_params": 61,
+        "shuffle_tools": 47,
+        "paraphrase": 61,
+        "style_python": 61,
+        "_perturbed": 61
+      },
+      "skipped": {
+        "call to tool not in schema: 'DeleteReminder'": 1,
+        "call to tool not in schema: 'GetUserToken'": 1,
+        "call to tool not in schema: 'AddMeeting'": 2,
+        "call to tool not in schema: 'QueryMeeting'": 1,
+        "call to tool not in schema: 'DeleteMeeting'": 1
+      }
+    },
+    "level3": {
+      "n": 131,
+      "applied": {
+        "tool_rename": 127,
+        "param_rename": 117,
+        "shuffle_params": 131,
+        "paraphrase": 131,
+        "style_python": 131,
+        "_perturbed": 131,
+        "distractors": 71,
+        "shuffle_tools": 111
+      },
+      "skipped": {}
+    }
+  },
+  "only_tool_synonym": {
+    "level1": {
+      "n": 399,
+      "applied": {
+        "tool_rename": 399,
+        "_perturbed": 399
+      },
+      "skipped": {}
+    },
+    "level2": {
+      "n": 67,
+      "applied": {
+        "tool_rename": 61,
+        "_perturbed": 61
+      },
+      "skipped": {
+        "call to tool not in schema: 'DeleteReminder'": 1,
+        "call to tool not in schema: 'GetUserToken'": 1,
+        "call to tool not in schema: 'AddMeeting'": 2,
+        "call to tool not in schema: 'QueryMeeting'": 1,
+        "call to tool not in schema: 'DeleteMeeting'": 1
+      }
+    },
+    "level3": {
+      "n": 131,
+      "applied": {
+        "tool_rename": 131,
+        "_perturbed": 131
+      },
+      "skipped": {}
+    }
+  },
+  "only_tool_opaque": {
+    "level1": {
+      "n": 399,
+      "applied": {
+        "tool_rename": 399,
+        "_perturbed": 399
+      },
+      "skipped": {}
+    },
+    "level2": {
+      "n": 67,
+      "applied": {
+        "tool_rename": 61,
+        "_perturbed": 61
+      },
+      "skipped": {
+        "call to tool not in schema: 'DeleteReminder'": 1,
+        "call to tool not in schema: 'GetUserToken'": 1,
+        "call to tool not in schema: 'AddMeeting'": 2,
+        "call to tool not in schema: 'QueryMeeting'": 1,
+        "call to tool not in schema: 'DeleteMeeting'": 1
+      }
+    },
+    "level3": {
+      "n": 131,
+      "applied": {
+        "tool_rename": 131,
+        "_perturbed": 131
+      },
+      "skipped": {}
+    }
+  },
+  "only_param_rename": {
+    "level1": {
+      "n": 399,
+      "applied": {
+        "param_rename": 395,
+        "_perturbed": 395
+      },
+      "skipped": {}
+    },
+    "level2": {
+      "n": 67,
+      "applied": {
+        "param_rename": 60,
+        "_perturbed": 60
+      },
+      "skipped": {
+        "call to tool not in schema: 'DeleteReminder'": 1,
+        "call to tool not in schema: 'GetUserToken'": 1,
+        "call to tool not in schema: 'AddMeeting'": 2,
+        "call to tool not in schema: 'QueryMeeting'": 1,
+        "call to tool not in schema: 'DeleteMeeting'": 1
+      }
+    },
+    "level3": {
+      "n": 131,
+      "applied": {
+        "param_rename": 131,
+        "_perturbed": 131
+      },
+      "skipped": {}
+    }
+  },
+  "only_shuffle": {
+    "level1": {
+      "n": 399,
+      "applied": {
+        "shuffle_params": 399,
+        "shuffle_tools": 294,
+        "_perturbed": 399
+      },
+      "skipped": {}
+    },
+    "level2": {
+      "n": 67,
+      "applied": {
+        "shuffle_params": 61,
+        "_perturbed": 61,
+        "shuffle_tools": 38
+      },
+      "skipped": {
+        "call to tool not in schema: 'DeleteReminder'": 1,
+        "call to tool not in schema: 'GetUserToken'": 1,
+        "call to tool not in schema: 'AddMeeting'": 2,
+        "call to tool not in schema: 'QueryMeeting'": 1,
+        "call to tool not in schema: 'DeleteMeeting'": 1
+      }
+    },
+    "level3": {
+      "n": 131,
+      "applied": {
+        "shuffle_params": 131,
+        "_perturbed": 131,
+        "shuffle_tools": 81
+      },
+      "skipped": {}
+    }
+  },
+  "only_paraphrase": {
+    "level1": {
+      "n": 399,
+      "applied": {
+        "paraphrase": 399,
+        "_perturbed": 399
+      },
+      "skipped": {}
+    },
+    "level2": {
+      "n": 67,
+      "applied": {
+        "paraphrase": 61,
+        "_perturbed": 61
+      },
+      "skipped": {
+        "call to tool not in schema: 'DeleteReminder'": 1,
+        "call to tool not in schema: 'GetUserToken'": 1,
+        "call to tool not in schema: 'AddMeeting'": 2,
+        "call to tool not in schema: 'QueryMeeting'": 1,
+        "call to tool not in schema: 'DeleteMeeting'": 1
+      }
+    },
+    "level3": {
+      "n": 131,
+      "applied": {
+        "paraphrase": 131,
+        "_perturbed": 131
+      },
+      "skipped": {}
+    }
+  },
+  "only_distractors": {
+    "level1": {
+      "n": 399,
+      "applied": {
+        "distractors": 399,
+        "_perturbed": 399
+      },
+      "skipped": {}
+    },
+    "level2": {
+      "n": 67,
+      "applied": {
+        "distractors": 61,
+        "_perturbed": 61
+      },
+      "skipped": {
+        "call to tool not in schema: 'DeleteReminder'": 1,
+        "call to tool not in schema: 'GetUserToken'": 1,
+        "call to tool not in schema: 'AddMeeting'": 2,
+        "call to tool not in schema: 'QueryMeeting'": 1,
+        "call to tool not in schema: 'DeleteMeeting'": 1
+      }
+    },
+    "level3": {
+      "n": 131,
+      "applied": {
+        "distractors": 131,
+        "_perturbed": 131
+      },
+      "skipped": {}
+    }
+  },
+  "only_python_style": {
+    "level1": {
+      "n": 399,
+      "applied": {
+        "style_python": 399,
+        "_perturbed": 399
+      },
+      "skipped": {}
+    },
+    "level2": {
+      "n": 67,
+      "applied": {
+        "style_python": 61,
+        "_perturbed": 61
+      },
+      "skipped": {
+        "call to tool not in schema: 'DeleteReminder'": 1,
+        "call to tool not in schema: 'GetUserToken'": 1,
+        "call to tool not in schema: 'AddMeeting'": 2,
+        "call to tool not in schema: 'QueryMeeting'": 1,
+        "call to tool not in schema: 'DeleteMeeting'": 1
+      }
+    },
+    "level3": {
+      "n": 131,
+      "applied": {
+        "style_python": 131,
+        "_perturbed": 131
+      },
+      "skipped": {}
+    }
+  }
+}

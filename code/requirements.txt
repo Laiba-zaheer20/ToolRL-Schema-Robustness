@@ -1,0 +1,6 @@
+# Local (CPU) tooling: perturbation library + tests.
+# The library itself uses only the Python standard library (3.9+).
+pytest>=7
+# Only for parquet mode (reading/writing veRL train.parquet / test.parquet):
+pandas>=2.0
+pyarrow>=14

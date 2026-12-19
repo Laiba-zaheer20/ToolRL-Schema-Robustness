@@ -1,0 +1,94 @@
+{
+  "/kaggle/working/ckpt_sft/sft_s0/merged": {
+    "clean": {
+      "lv1_acc": 57.64,
+      "lv2_acc": 50.75,
+      "lv3_acc": 36.64,
+      "overall_acc": 52.26,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 233.7
+    },
+    "eval_heldout": {
+      "lv1_acc": 49.12,
+      "lv2_acc": 44.78,
+      "lv3_acc": 28.24,
+      "overall_acc": 44.05,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 354.4
+    },
+    "eval_seen": {
+      "lv1_acc": 47.37,
+      "lv2_acc": 44.78,
+      "lv3_acc": 25.19,
+      "overall_acc": 42.21,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 341.7
+    },
+    "only_tool_synonym": {
+      "lv1_acc": 54.89,
+      "lv2_acc": 49.25,
+      "lv3_acc": 39.69,
+      "overall_acc": 50.92,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 282.2
+    },
+    "only_tool_opaque": {
+      "lv1_acc": 52.88,
+      "lv2_acc": 50.75,
+      "lv3_acc": 38.17,
+      "overall_acc": 49.41,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 333.5
+    },
+    "only_param_rename": {
+      "lv1_acc": 53.13,
+      "lv2_acc": 52.24,
+      "lv3_acc": 37.4,
+      "overall_acc": 49.58,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 298.7
+    },
+    "only_shuffle": {
+      "lv1_acc": 53.88,
+      "lv2_acc": 53.73,
+      "lv3_acc": 31.3,
+      "overall_acc": 48.91,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 274.5
+    },
+    "only_paraphrase": {
+      "lv1_acc": 55.39,
+      "lv2_acc": 44.78,
+      "lv3_acc": 34.35,
+      "overall_acc": 49.58,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 271.7
+    },
+    "only_distractors": {
+      "lv1_acc": 52.38,
+      "lv2_acc": 34.33,
+      "lv3_acc": 32.82,
+      "overall_acc": 46.06,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 347.8
+    },
+    "only_python_style": {
+      "lv1_acc": 52.88,
+      "lv2_acc": 53.73,
+      "lv3_acc": 35.11,
+      "overall_acc": 49.08,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 235.8
+    }
+  }
+}

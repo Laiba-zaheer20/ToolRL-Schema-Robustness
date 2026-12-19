@@ -1,0 +1,94 @@
+{
+  "/kaggle/working/ckpt_sft/sft_s1/merged": {
+    "clean": {
+      "lv1_acc": 53.88,
+      "lv2_acc": 43.28,
+      "lv3_acc": 28.24,
+      "overall_acc": 47.07,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 262.6
+    },
+    "eval_heldout": {
+      "lv1_acc": 47.87,
+      "lv2_acc": 31.34,
+      "lv3_acc": 25.95,
+      "overall_acc": 41.21,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 391.1
+    },
+    "eval_seen": {
+      "lv1_acc": 45.86,
+      "lv2_acc": 41.79,
+      "lv3_acc": 22.14,
+      "overall_acc": 40.2,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 386.8
+    },
+    "only_tool_synonym": {
+      "lv1_acc": 51.13,
+      "lv2_acc": 40.3,
+      "lv3_acc": 32.82,
+      "overall_acc": 45.9,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 311.1
+    },
+    "only_tool_opaque": {
+      "lv1_acc": 50.63,
+      "lv2_acc": 58.21,
+      "lv3_acc": 27.48,
+      "overall_acc": 46.4,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 359.3
+    },
+    "only_param_rename": {
+      "lv1_acc": 53.38,
+      "lv2_acc": 44.78,
+      "lv3_acc": 26.72,
+      "overall_acc": 46.57,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 329.0
+    },
+    "only_shuffle": {
+      "lv1_acc": 52.38,
+      "lv2_acc": 41.79,
+      "lv3_acc": 25.19,
+      "overall_acc": 45.23,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 304.5
+    },
+    "only_paraphrase": {
+      "lv1_acc": 54.39,
+      "lv2_acc": 46.27,
+      "lv3_acc": 30.53,
+      "overall_acc": 48.24,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 303.3
+    },
+    "only_distractors": {
+      "lv1_acc": 48.12,
+      "lv2_acc": 31.34,
+      "lv3_acc": 25.19,
+      "overall_acc": 41.21,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 388.5
+    },
+    "only_python_style": {
+      "lv1_acc": 55.64,
+      "lv2_acc": 43.28,
+      "lv3_acc": 35.11,
+      "overall_acc": 49.75,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 264.0
+    }
+  }
+}

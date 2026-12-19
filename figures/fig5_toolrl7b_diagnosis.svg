@@ -1,0 +1,72 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='484' viewBox='0 0 900 484' role='img'>
+<title>Figure 5. Diagnosis: the released ToolRL-7B is as fragile as its base model</title>
+<rect width='900' height='484' fill='#ffffff'/>
+<text x='24.0' y='30.0' font-size='16' fill='#191919' text-anchor='start' font-weight='600' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Figure 5. Diagnosis: the released ToolRL-7B is as fragile as its base model</text>
+<text x='24.0' y='50.0' font-size='12' fill='#666666' text-anchor='start' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Clean accuracy 65.2 (ToolRL) vs 58.1 (base). Distractors, Python style and opaque names hurt ToolRL most.</text>
+<line x1='170.0' x2='170.0' y1='80' y2='414' stroke='#e6e6e6' stroke-width='1'/>
+<text x='170.0' y='430.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>-10</text>
+<line x1='270.0' x2='270.0' y1='80' y2='414' stroke='#e6e6e6' stroke-width='1'/>
+<text x='270.0' y='430.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>-8</text>
+<line x1='370.0' x2='370.0' y1='80' y2='414' stroke='#e6e6e6' stroke-width='1'/>
+<text x='370.0' y='430.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>-6</text>
+<line x1='470.0' x2='470.0' y1='80' y2='414' stroke='#e6e6e6' stroke-width='1'/>
+<text x='470.0' y='430.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>-4</text>
+<line x1='570.0' x2='570.0' y1='80' y2='414' stroke='#e6e6e6' stroke-width='1'/>
+<text x='570.0' y='430.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>-2</text>
+<line x1='670.0' x2='670.0' y1='80' y2='414' stroke='#b3b3b3' stroke-width='1'/>
+<text x='670.0' y='430.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>0</text>
+<line x1='770.0' x2='770.0' y1='80' y2='414' stroke='#e6e6e6' stroke-width='1'/>
+<text x='770.0' y='430.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>+2</text>
+<line x1='870.0' x2='870.0' y1='80' y2='414' stroke='#e6e6e6' stroke-width='1'/>
+<text x='870.0' y='430.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>+4</text>
+<text x='520.0' y='448.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Accuracy change vs clean (points); 95% paired bootstrap CI</text>
+<text x='158.0' y='112.0' font-size='12' fill='#191919' text-anchor='end' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Held-out (combined)</text>
+<line x1='402.0' x2='670.0' y1='102.0' y2='102.0' stroke='#a3a3a3' stroke-width='2'><title>Qwen2.5-7B-Instruct | Held-out (combined): -2.7 [-5.4, +0.0]</title></line>
+<circle cx='536.0' cy='102.0' r='5' fill='#a3a3a3' stroke='#ffffff' stroke-width='2'><title>Qwen2.5-7B-Instruct | Held-out (combined): -2.7 [-5.4, +0.0]</title></circle>
+<line x1='318.2' x2='561.1' y1='114.0' y2='114.0' stroke='#f47230' stroke-width='2'><title>ToolRL-7B (released) | Held-out (combined): -4.5 [-7.0, -2.2]</title></line>
+<circle cx='443.9' cy='114.0' r='5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>ToolRL-7B (released) | Held-out (combined): -4.5 [-7.0, -2.2]</title></circle>
+<text x='158.0' y='148.0' font-size='12' fill='#191919' text-anchor='end' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Seen (combined)</text>
+<line x1='343.4' x2='594.6' y1='138.0' y2='138.0' stroke='#a3a3a3' stroke-width='2'><title>Qwen2.5-7B-Instruct | Seen (combined): -4.0 [-6.5, -1.5]</title></line>
+<circle cx='469.0' cy='138.0' r='5' fill='#a3a3a3' stroke='#ffffff' stroke-width='2'><title>Qwen2.5-7B-Instruct | Seen (combined): -4.0 [-6.5, -1.5]</title></circle>
+<line x1='376.9' x2='594.6' y1='150.0' y2='150.0' stroke='#f47230' stroke-width='2'><title>ToolRL-7B (released) | Seen (combined): -3.7 [-5.9, -1.5]</title></line>
+<circle cx='485.7' cy='150.0' r='5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>ToolRL-7B (released) | Seen (combined): -3.7 [-5.9, -1.5]</title></circle>
+<text x='158.0' y='184.0' font-size='12' fill='#191919' text-anchor='end' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Tool synonym</text>
+<line x1='519.2' x2='711.9' y1='174.0' y2='174.0' stroke='#a3a3a3' stroke-width='2'><title>Qwen2.5-7B-Instruct | Tool synonym: -1.0 [-3.0, +0.8]</title></line>
+<circle cx='619.7' cy='174.0' r='5' fill='#a3a3a3' stroke='#ffffff' stroke-width='2'><title>Qwen2.5-7B-Instruct | Tool synonym: -1.0 [-3.0, +0.8]</title></circle>
+<line x1='552.7' x2='703.5' y1='186.0' y2='186.0' stroke='#f47230' stroke-width='2'><title>ToolRL-7B (released) | Tool synonym: -0.8 [-2.3, +0.7]</title></line>
+<circle cx='628.1' cy='186.0' r='5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>ToolRL-7B (released) | Tool synonym: -0.8 [-2.3, +0.7]</title></circle>
+<text x='158.0' y='220.0' font-size='12' fill='#191919' text-anchor='end' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Opaque tool names</text>
+<line x1='452.2' x2='686.8' y1='210.0' y2='210.0' stroke='#a3a3a3' stroke-width='2'><title>Qwen2.5-7B-Instruct | Opaque tool names: -2.0 [-4.4, +0.3]</title></line>
+<circle cx='569.5' cy='210.0' r='5' fill='#a3a3a3' stroke='#ffffff' stroke-width='2'><title>Qwen2.5-7B-Instruct | Opaque tool names: -2.0 [-4.4, +0.3]</title></circle>
+<line x1='435.5' x2='636.5' y1='222.0' y2='222.0' stroke='#f47230' stroke-width='2'><title>ToolRL-7B (released) | Opaque tool names: -2.7 [-4.7, -0.7]</title></line>
+<circle cx='536.0' cy='222.0' r='5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>ToolRL-7B (released) | Opaque tool names: -2.7 [-4.7, -0.7]</title></circle>
+<text x='158.0' y='256.0' font-size='12' fill='#191919' text-anchor='end' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Param rename</text>
+<line x1='460.6' x2='653.2' y1='246.0' y2='246.0' stroke='#a3a3a3' stroke-width='2'><title>Qwen2.5-7B-Instruct | Param rename: -2.2 [-4.2, -0.3]</title></line>
+<circle cx='561.1' cy='246.0' r='5' fill='#a3a3a3' stroke='#ffffff' stroke-width='2'><title>Qwen2.5-7B-Instruct | Param rename: -2.2 [-4.2, -0.3]</title></circle>
+<line x1='586.2' x2='745.4' y1='258.0' y2='258.0' stroke='#f47230' stroke-width='2'><title>ToolRL-7B (released) | Param rename: -0.2 [-1.7, +1.5]</title></line>
+<circle cx='661.6' cy='258.0' r='5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>ToolRL-7B (released) | Param rename: -0.2 [-1.7, +1.5]</title></circle>
+<text x='158.0' y='292.0' font-size='12' fill='#191919' text-anchor='end' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Shuffle</text>
+<line x1='577.9' x2='820.8' y1='282.0' y2='282.0' stroke='#a3a3a3' stroke-width='2'><title>Qwen2.5-7B-Instruct | Shuffle: +0.5 [-1.8, +3.0]</title></line>
+<circle cx='695.1' cy='282.0' r='5' fill='#a3a3a3' stroke='#ffffff' stroke-width='2'><title>Qwen2.5-7B-Instruct | Shuffle: +0.5 [-1.8, +3.0]</title></circle>
+<line x1='527.6' x2='711.9' y1='294.0' y2='294.0' stroke='#f47230' stroke-width='2'><title>ToolRL-7B (released) | Shuffle: -1.0 [-2.8, +0.8]</title></line>
+<circle cx='619.7' cy='294.0' r='5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>ToolRL-7B (released) | Shuffle: -1.0 [-2.8, +0.8]</title></circle>
+<text x='158.0' y='328.0' font-size='12' fill='#191919' text-anchor='end' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Paraphrase</text>
+<line x1='536.0' x2='670.0' y1='318.0' y2='318.0' stroke='#a3a3a3' stroke-width='2'><title>Qwen2.5-7B-Instruct | Paraphrase: -1.3 [-2.7, +0.0]</title></line>
+<circle cx='603.0' cy='318.0' r='5' fill='#a3a3a3' stroke='#ffffff' stroke-width='2'><title>Qwen2.5-7B-Instruct | Paraphrase: -1.3 [-2.7, +0.0]</title></circle>
+<line x1='552.7' x2='670.0' y1='330.0' y2='330.0' stroke='#f47230' stroke-width='2'><title>ToolRL-7B (released) | Paraphrase: -1.2 [-2.3, +0.0]</title></line>
+<circle cx='611.4' cy='330.0' r='5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>ToolRL-7B (released) | Paraphrase: -1.2 [-2.3, +0.0]</title></circle>
+<text x='158.0' y='364.0' font-size='12' fill='#191919' text-anchor='end' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Distractor tools</text>
+<line x1='435.5' x2='703.5' y1='354.0' y2='354.0' stroke='#a3a3a3' stroke-width='2'><title>Qwen2.5-7B-Instruct | Distractor tools: -2.0 [-4.7, +0.7]</title></line>
+<circle cx='569.5' cy='354.0' r='5' fill='#a3a3a3' stroke='#ffffff' stroke-width='2'><title>Qwen2.5-7B-Instruct | Distractor tools: -2.0 [-4.7, +0.7]</title></circle>
+<line x1='410.4' x2='603.0' y1='366.0' y2='366.0' stroke='#f47230' stroke-width='2'><title>ToolRL-7B (released) | Distractor tools: -3.2 [-5.2, -1.3]</title></line>
+<circle cx='510.9' cy='366.0' r='5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>ToolRL-7B (released) | Distractor tools: -3.2 [-5.2, -1.3]</title></circle>
+<text x='158.0' y='400.0' font-size='12' fill='#191919' text-anchor='end' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Python style</text>
+<line x1='402.0' x2='636.5' y1='390.0' y2='390.0' stroke='#a3a3a3' stroke-width='2'><title>Qwen2.5-7B-Instruct | Python style: -3.0 [-5.4, -0.7]</title></line>
+<circle cx='519.2' cy='390.0' r='5' fill='#a3a3a3' stroke='#ffffff' stroke-width='2'><title>Qwen2.5-7B-Instruct | Python style: -3.0 [-5.4, -0.7]</title></circle>
+<line x1='385.2' x2='586.2' y1='402.0' y2='402.0' stroke='#f47230' stroke-width='2'><title>ToolRL-7B (released) | Python style: -3.7 [-5.7, -1.7]</title></line>
+<circle cx='485.7' cy='402.0' r='5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>ToolRL-7B (released) | Python style: -3.7 [-5.7, -1.7]</title></circle>
+<rect x='170' y='457' width='12' height='12' rx='3' fill='#a3a3a3'/>
+<text x='188.0' y='467.0' font-size='12' fill='#191919' text-anchor='start' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Qwen2.5-7B-Instruct</text>
+<rect x='347' y='457' width='12' height='12' rx='3' fill='#f47230'/>
+<text x='365.0' y='467.0' font-size='12' fill='#191919' text-anchor='start' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>ToolRL-7B (released)</text>
+</svg>

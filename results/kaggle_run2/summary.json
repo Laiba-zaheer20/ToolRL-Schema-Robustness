@@ -1,0 +1,197 @@
+{
+  "Qwen/Qwen2.5-7B-Instruct": {
+    "only_tool_synonym": {
+      "lv1_acc": 64.66,
+      "lv2_acc": 41.79,
+      "lv3_acc": 41.98,
+      "overall_acc": 57.12,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 280.7
+    },
+    "only_tool_opaque": {
+      "lv1_acc": 64.66,
+      "lv2_acc": 41.79,
+      "lv3_acc": 37.4,
+      "overall_acc": 56.11,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 325.1
+    },
+    "only_param_rename": {
+      "lv1_acc": 64.91,
+      "lv2_acc": 34.33,
+      "lv3_acc": 39.69,
+      "overall_acc": 55.95,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 281.6
+    },
+    "only_shuffle": {
+      "lv1_acc": 66.92,
+      "lv2_acc": 41.79,
+      "lv3_acc": 41.98,
+      "overall_acc": 58.63,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 236.4
+    },
+    "only_paraphrase": {
+      "lv1_acc": 64.41,
+      "lv2_acc": 40.3,
+      "lv3_acc": 41.98,
+      "overall_acc": 56.78,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 234.0
+    },
+    "only_distractors": {
+      "lv1_acc": 66.17,
+      "lv2_acc": 35.82,
+      "lv3_acc": 35.88,
+      "overall_acc": 56.11,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 315.8
+    },
+    "only_python_style": {
+      "lv1_acc": 64.41,
+      "lv2_acc": 40.3,
+      "lv3_acc": 34.35,
+      "overall_acc": 55.11,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 172.0
+    }
+  },
+  "emrecanacikgoz/Qwen2.5-7B-Instruct-ToolRL-grpo-cold": {
+    "only_tool_synonym": {
+      "lv1_acc": 72.93,
+      "lv2_acc": 61.19,
+      "lv3_acc": 39.69,
+      "overall_acc": 64.32,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 239.4
+    },
+    "only_tool_opaque": {
+      "lv1_acc": 71.93,
+      "lv2_acc": 49.25,
+      "lv3_acc": 40.46,
+      "overall_acc": 62.48,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 288.0
+    },
+    "only_param_rename": {
+      "lv1_acc": 73.68,
+      "lv2_acc": 56.72,
+      "lv3_acc": 42.75,
+      "overall_acc": 64.99,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 250.3
+    },
+    "only_shuffle": {
+      "lv1_acc": 72.18,
+      "lv2_acc": 59.7,
+      "lv3_acc": 41.98,
+      "overall_acc": 64.15,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 228.2
+    },
+    "only_paraphrase": {
+      "lv1_acc": 73.18,
+      "lv2_acc": 56.72,
+      "lv3_acc": 39.69,
+      "overall_acc": 63.99,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 226.4
+    },
+    "only_distractors": {
+      "lv1_acc": 73.93,
+      "lv2_acc": 50.75,
+      "lv3_acc": 31.3,
+      "overall_acc": 61.98,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 310.5
+    },
+    "only_python_style": {
+      "lv1_acc": 72.93,
+      "lv2_acc": 50.75,
+      "lv3_acc": 32.06,
+      "overall_acc": 61.47,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 135.7
+    }
+  },
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "only_tool_synonym": {
+      "lv1_acc": 27.82,
+      "lv2_acc": 44.78,
+      "lv3_acc": 30.53,
+      "overall_acc": 30.32,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 151.5
+    },
+    "only_tool_opaque": {
+      "lv1_acc": 27.32,
+      "lv2_acc": 31.34,
+      "lv3_acc": 24.43,
+      "overall_acc": 27.14,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 172.3
+    },
+    "only_param_rename": {
+      "lv1_acc": 34.84,
+      "lv2_acc": 34.33,
+      "lv3_acc": 32.06,
+      "overall_acc": 34.17,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 156.8
+    },
+    "only_shuffle": {
+      "lv1_acc": 31.58,
+      "lv2_acc": 43.28,
+      "lv3_acc": 29.77,
+      "overall_acc": 32.5,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 148.3
+    },
+    "only_paraphrase": {
+      "lv1_acc": 30.58,
+      "lv2_acc": 44.78,
+      "lv3_acc": 30.53,
+      "overall_acc": 32.16,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 142.3
+    },
+    "only_distractors": {
+      "lv1_acc": 29.07,
+      "lv2_acc": 34.33,
+      "lv3_acc": 25.95,
+      "overall_acc": 28.98,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 190.3
+    },
+    "only_python_style": {
+      "lv1_acc": 54.14,
+      "lv2_acc": 62.69,
+      "lv3_acc": 40.46,
+      "overall_acc": 52.09,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 89.6
+    }
+  }
+}

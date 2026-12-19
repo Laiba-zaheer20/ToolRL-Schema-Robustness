@@ -1,0 +1,38 @@
+{
+  "n_in": 4000,
+  "n_out": 4000,
+  "copies": 1,
+  "applied": {
+    "distractors": 592,
+    "param_rename": 948,
+    "shuffle_tools": 829,
+    "_perturbed_examples": 1922,
+    "tool_rename": 1092,
+    "paraphrase": 990,
+    "shuffle_params": 963
+  },
+  "skipped": {
+    "call to tool not in schema": 13
+  },
+  "config": {
+    "split": "train",
+    "p_any": 0.5,
+    "p_tool_rename": 0.6,
+    "tool_rename_per_tool": 0.8,
+    "opaque_share": 0.25,
+    "p_param_rename": 0.5,
+    "param_rename_per_param": 0.6,
+    "p_shuffle_params": 0.5,
+    "p_shuffle_tools": 0.5,
+    "p_paraphrase": 0.5,
+    "paraphrase_rule_prob": 0.6,
+    "p_distractors": 0.3,
+    "n_distractors": [
+      1,
+      3
+    ],
+    "render_style": "native",
+    "paraphrase_cache": null
+  },
+  "seed": 0
+}

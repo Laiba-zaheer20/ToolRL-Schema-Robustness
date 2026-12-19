@@ -1,0 +1,94 @@
+{
+  "/kaggle/working/ckpt_s1/grpo_perturb/merged": {
+    "clean": {
+      "lv1_acc": 59.9,
+      "lv2_acc": 49.25,
+      "lv3_acc": 38.17,
+      "overall_acc": 53.94,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 61.2
+    },
+    "eval_heldout": {
+      "lv1_acc": 57.39,
+      "lv2_acc": 38.81,
+      "lv3_acc": 41.98,
+      "overall_acc": 51.93,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 145.8
+    },
+    "eval_seen": {
+      "lv1_acc": 55.64,
+      "lv2_acc": 34.33,
+      "lv3_acc": 38.93,
+      "overall_acc": 49.58,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 147.2
+    },
+    "only_tool_synonym": {
+      "lv1_acc": 60.9,
+      "lv2_acc": 49.25,
+      "lv3_acc": 39.69,
+      "overall_acc": 54.94,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 111.0
+    },
+    "only_tool_opaque": {
+      "lv1_acc": 60.65,
+      "lv2_acc": 49.25,
+      "lv3_acc": 47.33,
+      "overall_acc": 56.45,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 134.0
+    },
+    "only_param_rename": {
+      "lv1_acc": 58.4,
+      "lv2_acc": 50.75,
+      "lv3_acc": 34.35,
+      "overall_acc": 52.26,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 117.3
+    },
+    "only_shuffle": {
+      "lv1_acc": 61.4,
+      "lv2_acc": 44.78,
+      "lv3_acc": 39.69,
+      "overall_acc": 54.77,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 120.3
+    },
+    "only_paraphrase": {
+      "lv1_acc": 59.9,
+      "lv2_acc": 47.76,
+      "lv3_acc": 39.69,
+      "overall_acc": 54.1,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 106.0
+    },
+    "only_distractors": {
+      "lv1_acc": 59.15,
+      "lv2_acc": 32.84,
+      "lv3_acc": 33.59,
+      "overall_acc": 50.59,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 153.3
+    },
+    "only_python_style": {
+      "lv1_acc": 58.9,
+      "lv2_acc": 52.24,
+      "lv3_acc": 43.51,
+      "overall_acc": 54.77,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 62.4
+    }
+  }
+}

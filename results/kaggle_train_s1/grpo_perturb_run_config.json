@@ -1,0 +1,64 @@
+{
+  "algo": "grpo",
+  "condition": "perturb",
+  "preset": "train",
+  "p": null,
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "out": "/kaggle/working/ckpt_s1/grpo_perturb",
+  "epochs": 2,
+  "max_steps": 500,
+  "hours": 9.5,
+  "lr": 1e-05,
+  "lora_r": 32,
+  "batch": 2,
+  "grad_accum": 16,
+  "num_generations": 4,
+  "max_prompt": 2048,
+  "max_completion": 512,
+  "use_vllm": true,
+  "vllm_mem": 0.25,
+  "save_steps": 25,
+  "seed": 1,
+  "merge_only": false,
+  "data_stats": {
+    "n_in": 3842,
+    "n_out": 7684,
+    "copies": 2,
+    "applied": {
+      "distractors": 1053,
+      "tool_rename": 2157,
+      "param_rename": 1831,
+      "_perturbed_examples": 3700,
+      "shuffle_tools": 1570,
+      "paraphrase": 1919,
+      "shuffle_params": 1948
+    },
+    "skipped": {
+      "call to tool not in schema": 26
+    },
+    "config": {
+      "split": "train",
+      "p_any": 0.5,
+      "p_tool_rename": 0.6,
+      "tool_rename_per_tool": 0.8,
+      "opaque_share": 0.25,
+      "p_param_rename": 0.5,
+      "param_rename_per_param": 0.6,
+      "p_shuffle_params": 0.5,
+      "p_shuffle_tools": 0.5,
+      "p_paraphrase": 0.5,
+      "paraphrase_rule_prob": 0.6,
+      "p_distractors": 0.3,
+      "n_distractors": [
+        1,
+        3
+      ],
+      "render_style": "native",
+      "paraphrase_cache": null
+    },
+    "seed": 1,
+    "dropped_long": 78,
+    "dropped_too_many_tokens": 0
+  },
+  "n_rows": 7684
+}

@@ -1,0 +1,112 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1040' height='470' viewBox='0 0 1040 470' role='img'>
+<title>Figure 1. API-Bank accuracy by schema perturbation (Qwen2.5-1.5B, mean of 2 seeds)</title>
+<rect width='1040' height='470' fill='#ffffff'/>
+<text x='24.0' y='30.0' font-size='16' fill='#191919' text-anchor='start' font-weight='600' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Figure 1. API-Bank accuracy by schema perturbation (Qwen2.5-1.5B, mean of 2 seeds)</text>
+<text x='24.0' y='50.0' font-size='12' fill='#666666' text-anchor='start' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>597 items per bar; trained models use LoRA r=32. Numbers above bars: SFT and ours.</text>
+<line x1='60' x2='1016' y1='370.0' y2='370.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='52.0' y='374.0' font-size='11' fill='#666666' text-anchor='end' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>0</text>
+<line x1='60' x2='1016' y1='330.0' y2='330.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='52.0' y='334.0' font-size='11' fill='#666666' text-anchor='end' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>10</text>
+<line x1='60' x2='1016' y1='290.0' y2='290.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='52.0' y='294.0' font-size='11' fill='#666666' text-anchor='end' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>20</text>
+<line x1='60' x2='1016' y1='250.0' y2='250.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='52.0' y='254.0' font-size='11' fill='#666666' text-anchor='end' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>30</text>
+<line x1='60' x2='1016' y1='210.0' y2='210.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='52.0' y='214.0' font-size='11' fill='#666666' text-anchor='end' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>40</text>
+<line x1='60' x2='1016' y1='170.0' y2='170.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='52.0' y='174.0' font-size='11' fill='#666666' text-anchor='end' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>50</text>
+<line x1='60' x2='1016' y1='130.0' y2='130.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='52.0' y='134.0' font-size='11' fill='#666666' text-anchor='end' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>60</text>
+<line x1='60' x2='1016' y1='90.0' y2='90.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='52.0' y='94.0' font-size='11' fill='#666666' text-anchor='end' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>70</text>
+<text transform='rotate(-90 18 230.0)' x='18.0' y='230.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Accuracy (%)</text>
+<path d='M70.0,370.0 L70.0,243.3 Q70.0,239.3 74.0,239.3 L83.4,239.3 Q87.4,239.3 87.4,243.3 L87.4,370.0 Z' fill='#a3a3a3'><title>Untrained 1.5B | Clean: 32.7%</title></path>
+<path d='M89.4,370.0 L89.4,175.3 Q89.4,171.3 93.4,171.3 L102.8,171.3 Q106.8,171.3 106.8,175.3 L106.8,370.0 Z' fill='#00b894'><title>SFT | Clean: 49.7%</title></path>
+<text x='98.1' y='167.3' font-size='9' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>50</text>
+<path d='M108.8,370.0 L108.8,151.2 Q108.8,147.2 112.8,147.2 L122.2,147.2 Q126.2,147.2 126.2,151.2 L126.2,370.0 Z' fill='#f47230'><title>GRPO clean (ToolRL recipe) | Clean: 55.7%</title></path>
+<path d='M128.2,370.0 L128.2,154.9 Q128.2,150.9 132.2,150.9 L141.6,150.9 Q145.6,150.9 145.6,154.9 L145.6,370.0 Z' fill='#257de0'><title>GRPO + perturbation (ours) | Clean: 54.8%</title></path>
+<text x='136.9' y='146.9' font-size='9' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>55</text>
+<text x='107.8' y='388.0' font-size='11' fill='#191919' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Clean</text>
+<path d='M165.6,370.0 L165.6,193.8 Q165.6,189.8 169.6,189.8 L179.0,189.8 Q183.0,189.8 183.0,193.8 L183.0,370.0 Z' fill='#a3a3a3'><title>Untrained 1.5B | Held-out (combined): 45.1% (output-format artefact)</title></path>
+<text x='174.3' y='185.8' font-size='12' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>*</text>
+<path d='M185.0,370.0 L185.0,203.5 Q185.0,199.5 189.0,199.5 L198.4,199.5 Q202.4,199.5 202.4,203.5 L202.4,370.0 Z' fill='#00b894'><title>SFT | Held-out (combined): 42.6%</title></path>
+<text x='193.7' y='195.5' font-size='9' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>43</text>
+<path d='M204.4,370.0 L204.4,168.0 Q204.4,164.0 208.4,164.0 L217.8,164.0 Q221.8,164.0 221.8,168.0 L221.8,370.0 Z' fill='#f47230'><title>GRPO clean (ToolRL recipe) | Held-out (combined): 51.5%</title></path>
+<path d='M223.8,370.0 L223.8,168.6 Q223.8,164.6 227.8,164.6 L237.2,164.6 Q241.2,164.6 241.2,168.6 L241.2,370.0 Z' fill='#257de0'><title>GRPO + perturbation (ours) | Held-out (combined): 51.3%</title></path>
+<text x='232.5' y='160.6' font-size='9' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>51</text>
+<text x='203.4' y='388.0' font-size='11' fill='#191919' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Held-out</text>
+<text x='203.4' y='402.0' font-size='11' fill='#191919' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>(combined)</text>
+<path d='M261.2,370.0 L261.2,263.4 Q261.2,259.4 265.2,259.4 L274.6,259.4 Q278.6,259.4 278.6,263.4 L278.6,370.0 Z' fill='#a3a3a3'><title>Untrained 1.5B | Seen (combined): 27.6%</title></path>
+<path d='M280.6,370.0 L280.6,209.2 Q280.6,205.2 284.6,205.2 L294.0,205.2 Q298.0,205.2 298.0,209.2 L298.0,370.0 Z' fill='#00b894'><title>SFT | Seen (combined): 41.2%</title></path>
+<text x='289.3' y='201.2' font-size='9' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>41</text>
+<path d='M300.0,370.0 L300.0,171.7 Q300.0,167.7 304.0,167.7 L313.4,167.7 Q317.4,167.7 317.4,171.7 L317.4,370.0 Z' fill='#f47230'><title>GRPO clean (ToolRL recipe) | Seen (combined): 50.6%</title></path>
+<path d='M319.4,370.0 L319.4,176.0 Q319.4,172.0 323.4,172.0 L332.8,172.0 Q336.8,172.0 336.8,176.0 L336.8,370.0 Z' fill='#257de0'><title>GRPO + perturbation (ours) | Seen (combined): 49.5%</title></path>
+<text x='328.1' y='168.0' font-size='9' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>49</text>
+<text x='299.0' y='388.0' font-size='11' fill='#191919' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Seen</text>
+<text x='299.0' y='402.0' font-size='11' fill='#191919' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>(combined)</text>
+<path d='M356.8,370.0 L356.8,252.7 Q356.8,248.7 360.8,248.7 L370.2,248.7 Q374.2,248.7 374.2,252.7 L374.2,370.0 Z' fill='#a3a3a3'><title>Untrained 1.5B | Tool synonym: 30.3%</title></path>
+<path d='M376.2,370.0 L376.2,180.4 Q376.2,176.4 380.2,176.4 L389.6,176.4 Q393.6,176.4 393.6,180.4 L393.6,370.0 Z' fill='#00b894'><title>SFT | Tool synonym: 48.4%</title></path>
+<text x='384.9' y='172.4' font-size='9' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>48</text>
+<path d='M395.6,370.0 L395.6,146.2 Q395.6,142.2 399.6,142.2 L409.0,142.2 Q413.0,142.2 413.0,146.2 L413.0,370.0 Z' fill='#f47230'><title>GRPO clean (ToolRL recipe) | Tool synonym: 57.0%</title></path>
+<path d='M415.0,370.0 L415.0,153.2 Q415.0,149.2 419.0,149.2 L428.4,149.2 Q432.4,149.2 432.4,153.2 L432.4,370.0 Z' fill='#257de0'><title>GRPO + perturbation (ours) | Tool synonym: 55.2%</title></path>
+<text x='423.7' y='145.2' font-size='9' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>55</text>
+<text x='394.6' y='388.0' font-size='11' fill='#191919' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Tool</text>
+<text x='394.6' y='402.0' font-size='11' fill='#191919' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>synonym</text>
+<path d='M452.4,370.0 L452.4,265.5 Q452.4,261.5 456.4,261.5 L465.8,261.5 Q469.8,261.5 469.8,265.5 L469.8,370.0 Z' fill='#a3a3a3'><title>Untrained 1.5B | Opaque tool names: 27.1%</title></path>
+<path d='M471.8,370.0 L471.8,182.4 Q471.8,178.4 475.8,178.4 L485.2,178.4 Q489.2,178.4 489.2,182.4 L489.2,370.0 Z' fill='#00b894'><title>SFT | Opaque tool names: 47.9%</title></path>
+<text x='480.5' y='174.4' font-size='9' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>48</text>
+<path d='M491.2,370.0 L491.2,144.5 Q491.2,140.5 495.2,140.5 L504.6,140.5 Q508.6,140.5 508.6,144.5 L508.6,370.0 Z' fill='#f47230'><title>GRPO clean (ToolRL recipe) | Opaque tool names: 57.4%</title></path>
+<path d='M510.6,370.0 L510.6,147.9 Q510.6,143.9 514.6,143.9 L524.0,143.9 Q528.0,143.9 528.0,147.9 L528.0,370.0 Z' fill='#257de0'><title>GRPO + perturbation (ours) | Opaque tool names: 56.5%</title></path>
+<text x='519.3' y='139.9' font-size='9' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>57</text>
+<text x='490.2' y='388.0' font-size='11' fill='#191919' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Opaque</text>
+<text x='490.2' y='402.0' font-size='11' fill='#191919' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>tool names</text>
+<path d='M548.0,370.0 L548.0,237.3 Q548.0,233.3 552.0,233.3 L561.4,233.3 Q565.4,233.3 565.4,237.3 L565.4,370.0 Z' fill='#a3a3a3'><title>Untrained 1.5B | Param rename: 34.2%</title></path>
+<path d='M567.4,370.0 L567.4,181.7 Q567.4,177.7 571.4,177.7 L580.8,177.7 Q584.8,177.7 584.8,181.7 L584.8,370.0 Z' fill='#00b894'><title>SFT | Param rename: 48.1%</title></path>
+<text x='576.1' y='173.7' font-size='9' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>48</text>
+<path d='M586.8,370.0 L586.8,160.3 Q586.8,156.3 590.8,156.3 L600.2,156.3 Q604.2,156.3 604.2,160.3 L604.2,370.0 Z' fill='#f47230'><title>GRPO clean (ToolRL recipe) | Param rename: 53.4%</title></path>
+<path d='M606.2,370.0 L606.2,162.9 Q606.2,158.9 610.2,158.9 L619.6,158.9 Q623.6,158.9 623.6,162.9 L623.6,370.0 Z' fill='#257de0'><title>GRPO + perturbation (ours) | Param rename: 52.8%</title></path>
+<text x='614.9' y='154.9' font-size='9' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>53</text>
+<text x='585.8' y='388.0' font-size='11' fill='#191919' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Param</text>
+<text x='585.8' y='402.0' font-size='11' fill='#191919' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>rename</text>
+<path d='M643.6,370.0 L643.6,244.0 Q643.6,240.0 647.6,240.0 L657.0,240.0 Q661.0,240.0 661.0,244.0 L661.0,370.0 Z' fill='#a3a3a3'><title>Untrained 1.5B | Shuffle: 32.5%</title></path>
+<path d='M663.0,370.0 L663.0,185.7 Q663.0,181.7 667.0,181.7 L676.4,181.7 Q680.4,181.7 680.4,185.7 L680.4,370.0 Z' fill='#00b894'><title>SFT | Shuffle: 47.1%</title></path>
+<text x='671.7' y='177.7' font-size='9' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>47</text>
+<path d='M682.4,370.0 L682.4,146.5 Q682.4,142.5 686.4,142.5 L695.8,142.5 Q699.8,142.5 699.8,146.5 L699.8,370.0 Z' fill='#f47230'><title>GRPO clean (ToolRL recipe) | Shuffle: 56.9%</title></path>
+<path d='M701.8,370.0 L701.8,154.2 Q701.8,150.2 705.8,150.2 L715.2,150.2 Q719.2,150.2 719.2,154.2 L719.2,370.0 Z' fill='#257de0'><title>GRPO + perturbation (ours) | Shuffle: 54.9%</title></path>
+<text x='710.5' y='146.2' font-size='9' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>55</text>
+<text x='681.4' y='388.0' font-size='11' fill='#191919' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Shuffle</text>
+<path d='M739.2,370.0 L739.2,245.4 Q739.2,241.4 743.2,241.4 L752.6,241.4 Q756.6,241.4 756.6,245.4 L756.6,370.0 Z' fill='#a3a3a3'><title>Untrained 1.5B | Paraphrase: 32.2%</title></path>
+<path d='M758.6,370.0 L758.6,178.4 Q758.6,174.4 762.6,174.4 L772.0,174.4 Q776.0,174.4 776.0,178.4 L776.0,370.0 Z' fill='#00b894'><title>SFT | Paraphrase: 48.9%</title></path>
+<text x='767.3' y='170.4' font-size='9' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>49</text>
+<path d='M778.0,370.0 L778.0,151.6 Q778.0,147.6 782.0,147.6 L791.4,147.6 Q795.4,147.6 795.4,151.6 L795.4,370.0 Z' fill='#f47230'><title>GRPO clean (ToolRL recipe) | Paraphrase: 55.6%</title></path>
+<path d='M797.4,370.0 L797.4,155.6 Q797.4,151.6 801.4,151.6 L810.8,151.6 Q814.8,151.6 814.8,155.6 L814.8,370.0 Z' fill='#257de0'><title>GRPO + perturbation (ours) | Paraphrase: 54.6%</title></path>
+<text x='806.1' y='147.6' font-size='9' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>55</text>
+<text x='777.0' y='388.0' font-size='11' fill='#191919' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Paraphrase</text>
+<path d='M834.8,370.0 L834.8,258.1 Q834.8,254.1 838.8,254.1 L848.2,254.1 Q852.2,254.1 852.2,258.1 L852.2,370.0 Z' fill='#a3a3a3'><title>Untrained 1.5B | Distractor tools: 29.0%</title></path>
+<path d='M854.2,370.0 L854.2,199.5 Q854.2,195.5 858.2,195.5 L867.6,195.5 Q871.6,195.5 871.6,199.5 L871.6,370.0 Z' fill='#00b894'><title>SFT | Distractor tools: 43.6%</title></path>
+<text x='862.9' y='191.5' font-size='9' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>44</text>
+<path d='M873.6,370.0 L873.6,166.3 Q873.6,162.3 877.6,162.3 L887.0,162.3 Q891.0,162.3 891.0,166.3 L891.0,370.0 Z' fill='#f47230'><title>GRPO clean (ToolRL recipe) | Distractor tools: 51.9%</title></path>
+<path d='M893.0,370.0 L893.0,172.3 Q893.0,168.3 897.0,168.3 L906.4,168.3 Q910.4,168.3 910.4,172.3 L910.4,370.0 Z' fill='#257de0'><title>GRPO + perturbation (ours) | Distractor tools: 50.4%</title></path>
+<text x='901.7' y='164.3' font-size='9' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>50</text>
+<text x='872.6' y='388.0' font-size='11' fill='#191919' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Distractor</text>
+<text x='872.6' y='402.0' font-size='11' fill='#191919' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>tools</text>
+<path d='M930.4,370.0 L930.4,165.6 Q930.4,161.6 934.4,161.6 L943.8,161.6 Q947.8,161.6 947.8,165.6 L947.8,370.0 Z' fill='#a3a3a3'><title>Untrained 1.5B | Python style: 52.1% (output-format artefact)</title></path>
+<text x='939.1' y='157.6' font-size='12' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>*</text>
+<path d='M949.8,370.0 L949.8,176.3 Q949.8,172.3 953.8,172.3 L963.2,172.3 Q967.2,172.3 967.2,176.3 L967.2,370.0 Z' fill='#00b894'><title>SFT | Python style: 49.4%</title></path>
+<text x='958.5' y='168.3' font-size='9' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>49</text>
+<path d='M969.2,370.0 L969.2,154.9 Q969.2,150.9 973.2,150.9 L982.6,150.9 Q986.6,150.9 986.6,154.9 L986.6,370.0 Z' fill='#f47230'><title>GRPO clean (ToolRL recipe) | Python style: 54.8%</title></path>
+<path d='M988.6,370.0 L988.6,155.9 Q988.6,151.9 992.6,151.9 L1002.0,151.9 Q1006.0,151.9 1006.0,155.9 L1006.0,370.0 Z' fill='#257de0'><title>GRPO + perturbation (ours) | Python style: 54.5%</title></path>
+<text x='997.3' y='147.9' font-size='9' fill='#666666' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>55</text>
+<text x='968.2' y='388.0' font-size='11' fill='#191919' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Python</text>
+<text x='968.2' y='402.0' font-size='11' fill='#191919' text-anchor='middle' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>style</text>
+<line x1='60' x2='1016' y1='370.0' y2='370.0' stroke='#b3b3b3' stroke-width='1'/>
+<rect x='60' y='431' width='12' height='12' rx='3' fill='#a3a3a3'/>
+<text x='78.0' y='441.0' font-size='12' fill='#191919' text-anchor='start' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>Untrained 1.5B</text>
+<rect x='202' y='431' width='12' height='12' rx='3' fill='#00b894'/>
+<text x='220.0' y='441.0' font-size='12' fill='#191919' text-anchor='start' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>SFT</text>
+<rect x='267' y='431' width='12' height='12' rx='3' fill='#f47230'/>
+<text x='285.0' y='441.0' font-size='12' fill='#191919' text-anchor='start' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>GRPO clean (ToolRL recipe)</text>
+<rect x='493' y='431' width='12' height='12' rx='3' fill='#257de0'/>
+<text x='511.0' y='441.0' font-size='12' fill='#191919' text-anchor='start' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>GRPO + perturbation (ours)</text>
+<text x='1016.0' y='440.0' font-size='11' fill='#666666' text-anchor='end' font-weight='normal' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif'>* untrained score reflects output format, not skill</text>
+</svg>

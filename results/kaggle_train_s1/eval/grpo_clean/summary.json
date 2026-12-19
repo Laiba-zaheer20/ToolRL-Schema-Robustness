@@ -1,0 +1,94 @@
+{
+  "/kaggle/working/ckpt_s1/grpo_clean/merged": {
+    "clean": {
+      "lv1_acc": 64.41,
+      "lv2_acc": 46.27,
+      "lv3_acc": 40.46,
+      "overall_acc": 57.12,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 98.6
+    },
+    "eval_heldout": {
+      "lv1_acc": 58.65,
+      "lv2_acc": 35.82,
+      "lv3_acc": 41.98,
+      "overall_acc": 52.43,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 182.5
+    },
+    "eval_seen": {
+      "lv1_acc": 58.4,
+      "lv2_acc": 37.31,
+      "lv3_acc": 39.69,
+      "overall_acc": 51.93,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 168.0
+    },
+    "only_tool_synonym": {
+      "lv1_acc": 66.42,
+      "lv2_acc": 47.76,
+      "lv3_acc": 44.27,
+      "overall_acc": 59.46,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 142.5
+    },
+    "only_tool_opaque": {
+      "lv1_acc": 65.41,
+      "lv2_acc": 53.73,
+      "lv3_acc": 42.75,
+      "overall_acc": 59.13,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 168.2
+    },
+    "only_param_rename": {
+      "lv1_acc": 63.41,
+      "lv2_acc": 44.78,
+      "lv3_acc": 35.88,
+      "overall_acc": 55.28,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 151.1
+    },
+    "only_shuffle": {
+      "lv1_acc": 65.66,
+      "lv2_acc": 41.79,
+      "lv3_acc": 43.51,
+      "overall_acc": 58.12,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 138.2
+    },
+    "only_paraphrase": {
+      "lv1_acc": 63.66,
+      "lv2_acc": 47.76,
+      "lv3_acc": 43.51,
+      "overall_acc": 57.45,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 138.9
+    },
+    "only_distractors": {
+      "lv1_acc": 59.4,
+      "lv2_acc": 40.3,
+      "lv3_acc": 39.69,
+      "overall_acc": 52.93,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 190.1
+    },
+    "only_python_style": {
+      "lv1_acc": 61.9,
+      "lv2_acc": 43.28,
+      "lv3_acc": 41.22,
+      "overall_acc": 55.28,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 94.2
+    }
+  }
+}

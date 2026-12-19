@@ -1,0 +1,39 @@
+{
+  "n_in": 4000,
+  "n_out": 4000,
+  "copies": 1,
+  "applied": {
+    "tool_rename": 3856,
+    "param_rename": 3806,
+    "shuffle_params": 3987,
+    "shuffle_tools": 3519,
+    "paraphrase": 3987,
+    "style_python": 3987,
+    "_perturbed_examples": 3987,
+    "distractors": 1950
+  },
+  "skipped": {
+    "call to tool not in schema": 13
+  },
+  "config": {
+    "split": "heldout",
+    "p_any": 1.0,
+    "p_tool_rename": 1.0,
+    "tool_rename_per_tool": 0.8,
+    "opaque_share": 0.25,
+    "p_param_rename": 1.0,
+    "param_rename_per_param": 0.6,
+    "p_shuffle_params": 1.0,
+    "p_shuffle_tools": 1.0,
+    "p_paraphrase": 1.0,
+    "paraphrase_rule_prob": 0.6,
+    "p_distractors": 0.5,
+    "n_distractors": [
+      1,
+      3
+    ],
+    "render_style": "python",
+    "paraphrase_cache": null
+  },
+  "seed": 0
+}

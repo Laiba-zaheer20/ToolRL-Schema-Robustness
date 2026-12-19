@@ -1,0 +1,118 @@
+{
+  "Qwen/Qwen2.5-7B-Instruct": {
+    "clean": {
+      "lv1_acc": 65.66,
+      "lv2_acc": 41.79,
+      "lv3_acc": 43.51,
+      "overall_acc": 58.12,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 152.1
+    },
+    "eval_heldout": {
+      "lv1_acc": 65.16,
+      "lv2_acc": 38.81,
+      "lv3_acc": 34.35,
+      "overall_acc": 55.44,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 338.3
+    },
+    "eval_seen": {
+      "lv1_acc": 63.91,
+      "lv2_acc": 34.33,
+      "lv3_acc": 34.35,
+      "overall_acc": 54.1,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 361.6
+    }
+  },
+  "emrecanacikgoz/Qwen2.5-7B-Instruct-ToolRL-grpo-cold": {
+    "clean": {
+      "lv1_acc": 74.44,
+      "lv2_acc": 61.19,
+      "lv3_acc": 38.93,
+      "overall_acc": 65.16,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 142.8
+    },
+    "eval_heldout": {
+      "lv1_acc": 70.93,
+      "lv2_acc": 52.24,
+      "lv3_acc": 33.59,
+      "overall_acc": 60.64,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 328.8
+    },
+    "eval_seen": {
+      "lv1_acc": 70.93,
+      "lv2_acc": 53.73,
+      "lv3_acc": 36.64,
+      "overall_acc": 61.47,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 319.8
+    }
+  },
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "clean": {
+      "lv1_acc": 30.83,
+      "lv2_acc": 41.79,
+      "lv3_acc": 33.59,
+      "overall_acc": 32.66,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 102.7
+    },
+    "eval_heldout": {
+      "lv1_acc": 48.62,
+      "lv2_acc": 49.25,
+      "lv3_acc": 32.06,
+      "overall_acc": 45.06,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 177.9
+    },
+    "eval_seen": {
+      "lv1_acc": 27.82,
+      "lv2_acc": 34.33,
+      "lv3_acc": 23.66,
+      "overall_acc": 27.64,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 181.3
+    }
+  },
+  "Qwen/Qwen2.5-3B-Instruct": {
+    "clean": {
+      "lv1_acc": 44.86,
+      "lv2_acc": 22.39,
+      "lv3_acc": 16.79,
+      "overall_acc": 36.18,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 157.8
+    },
+    "eval_heldout": {
+      "lv1_acc": 46.12,
+      "lv2_acc": 22.39,
+      "lv3_acc": 15.27,
+      "overall_acc": 36.68,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 324.8
+    },
+    "eval_seen": {
+      "lv1_acc": 45.11,
+      "lv2_acc": 22.39,
+      "lv3_acc": 10.69,
+      "overall_acc": 35.01,
+      "n": 597,
+      "too_long": 0,
+      "seconds": 325.3
+    }
+  }
+}
